@@ -23,4 +23,4 @@ Run the unit tests:
 - Compute property summaries on the fly during the single pass.
 
 ## AI Tool Usage
-I used Gemini to understand the billing rules, structure the integer round-half-up helper and validation functions in `bill.py`, draft the unit test cases in `test_bill.py`. I reviewed and tested the code locally.
+I used Gemini only to confirm the integer round-half-up division formula `(numerator + denominator // 2) // denominator` without using floating-point math.
