@@ -1,0 +1,11 @@
+line,booking_id,reason
+11,B1003,duplicate booking_id
+12,B1010,check_out must be after check_in
+13,B1011,check_out must be after check_in
+14,B1012,check_in is not a valid calendar date
+15,B1013,rate_paise is blank
+16,B1014,rate_paise is negative
+17,B1015,discount_pct is above 100
+18,B1016,rate_paise is not a whole number
+23,,booking_id is blank
+25,B1022,check_in is not in YYYY-MM-DD format
